@@ -1,11 +1,11 @@
-## Heyyyyyyyyyy!
+## Hello and welcome to my github page :)
 
 I'm Guqi, a maths undergrad at Imperial College London.
 
-I'm currently building Andare, which is an iOS app that calculates cadence for cycling and running workouts.
+I'm currently building Orimono, a drum machine where you can explore any integer loops and subdivisions.
 
-Here are my contact details:
-Email: neg2sode@icloud.com
+Please contact me via my personal email:
+neg2sode@icloud.com
 
 <!--
 **neg2sode/neg2sode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
