@@ -1,4 +1,4 @@
-## Hello and welcome to my github page :)
+## Hello! Welcome :)
 
 I'm Guqi, a maths undergrad at Imperial College London.
 
