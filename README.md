@@ -1,8 +1,9 @@
-## Hello! Welcome :)
+## Hello and Welcome!
 
-I'm Guqi, a maths undergrad at Imperial College London.
+I'm currently building Orimono - a drum machine with which you can explore any integer loops and subdivisions, and share your work via just a link.
+And Elaboramus - where you can write or doodle stuff together with your friend over WebRTC.
 
-I'm currently building Orimono, a drum machine where you can explore any integer loops and subdivisions.
+Call me Guqi :)
 
 Please contact me via my personal email:
 neg2sode@icloud.com
