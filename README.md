@@ -1,6 +1,7 @@
 ## Hello and Welcome!
 
 I'm currently building Orimono - a drum machine with which you can explore any integer loops and subdivisions, and share your work via just a link.
+
 And Elaboramus - where you can write or doodle stuff together with your friend over WebRTC.
 
 Call me Guqi :)
